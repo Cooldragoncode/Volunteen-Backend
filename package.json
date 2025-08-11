@@ -1,0 +1,30 @@
+{
+  "name": "volunteen-backend",
+  "version": "1.0.0",
+  "description": "Backend for Volunteen app \u2014 proxies Volunteer Connector and stores volunteer hours in Firebase Firestore.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7",
+    "firebase-admin": "^11.11.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "keywords": [
+    "volunteer",
+    "firebase",
+    "express",
+    "volunteen"
+  ]
+}
